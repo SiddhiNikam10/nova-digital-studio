@@ -1,0 +1,114 @@
+/* ==========================================================================
+   NOVA Digital Studio — Design Tokens & Theme Variables
+   ========================================================================== */
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Core Palette */
+  --bg: #080808;
+  --surface: #111111;
+  --surface-elevated: #171717;
+  --surface-hover: #1e1e1e;
+  --surface-glass: rgba(8, 8, 8, 0.86);
+
+  --text-primary: #f5f5f0;
+  --text-secondary: #a3a3a3;
+  --text-muted: #787872;
+
+  --accent: #c6f432;
+  --accent-hover: #d5f95f;
+  --accent-ink: #080808;
+  --accent-text: #c6f432;
+  --accent-subtle: rgba(198, 244, 50, 0.1);
+  --accent-border: rgba(198, 244, 50, 0.35);
+
+  --border: #292929;
+  --border-strong: #3f3f3c;
+
+  /* Semantic Feedback */
+  --success: #4ade80;
+  --success-bg: rgba(74, 222, 128, 0.12);
+  --error: #f87171;
+  --error-bg: rgba(248, 113, 113, 0.12);
+  --warning: #fbbf24;
+  --warning-bg: rgba(251, 191, 36, 0.12);
+
+  /* Grid / Editorial Lines */
+  --grid-line: rgba(255, 255, 255, 0.045);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #f4f4ee;
+  --surface: #ffffff;
+  --surface-elevated: #eaeae2;
+  --surface-hover: #e2e2d8;
+  --surface-glass: rgba(244, 244, 238, 0.9);
+
+  --text-primary: #0b0b0b;
+  --text-secondary: #4a4a46;
+  --text-muted: #686860;
+
+  --accent: #c6f432;
+  --accent-hover: #b8e820;
+  --accent-ink: #080808;
+  /* Darker olive-lime for accessible text contrast on light surfaces */
+  --accent-text: #456200;
+  --accent-subtle: rgba(130, 179, 0, 0.14);
+  --accent-border: rgba(69, 98, 0, 0.32);
+
+  --border: #d4d4cb;
+  --border-strong: #b4b4a8;
+
+  --success: #15803d;
+  --success-bg: rgba(21, 128, 61, 0.1);
+  --error: #b91c1c;
+  --error-bg: rgba(185, 28, 28, 0.1);
+  --warning: #b45309;
+  --warning-bg: rgba(180, 83, 9, 0.1);
+
+  --grid-line: rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 24px 50px rgba(0, 0, 0, 0.1);
+}
+
+:root {
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.72rem, 0.7rem + 0.1vw, 0.78rem);
+  --text-sm: clamp(0.84rem, 0.82rem + 0.12vw, 0.92rem);
+  --text-base: clamp(0.96rem, 0.94rem + 0.18vw, 1.05rem);
+  --text-lg: clamp(1.08rem, 1.02rem + 0.35vw, 1.25rem);
+  --text-xl: clamp(1.3rem, 1.15rem + 0.7vw, 1.75rem);
+  --text-2xl: clamp(1.75rem, 1.4rem + 1.5vw, 2.75rem);
+  --text-3xl: clamp(2.25rem, 1.65rem + 2.6vw, 4rem);
+  --text-hero: clamp(2.35rem, 1.45rem + 4.2vw, 5.25rem);
+
+  /* Spacing & Layout */
+  --container-max: 1320px;
+  --gutter: clamp(1rem, 3vw, 2.5rem);
+  --section-py: clamp(4.25rem, 7vw, 7.5rem);
+  --nav-height: 74px;
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 160ms;
+  --duration-base: 260ms;
+  --duration-slow: 450ms;
+}
